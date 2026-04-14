@@ -1,0 +1,23 @@
+{
+  "name": "03-prompt-engineering",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx prompts.ts",
+    "zero-shot": "tsx prompts.ts zero-shot",
+    "few-shot": "tsx prompts.ts few-shot",
+    "cot": "tsx prompts.ts cot",
+    "system": "tsx prompts.ts system",
+    "temperature": "tsx prompts.ts temperature",
+    "verbosity": "tsx prompts.ts verbosity"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.34.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "03-memory",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "drift": "tsx memory.ts drift",
+    "external": "tsx memory.ts external",
+    "checkpoint": "tsx memory.ts checkpoint"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.34.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}

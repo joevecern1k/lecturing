@@ -1,0 +1,15 @@
+{
+  "name": "microgpt-ts",
+  "version": "1.0.0",
+  "description": "microgpt — pure TypeScript, zero runtime dependencies",
+  "main": "dist/microgpt.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/microgpt.js",
+    "dev": "npx ts-node microgpt.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "@types/node": "^20.12.7"
+  }
+}
